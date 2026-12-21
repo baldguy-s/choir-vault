@@ -41,8 +41,8 @@
       "type": "sunday_pm",
       "songs": [
         {
-          "songId": "",
-          "title": "",
+          "songId": "silent-night",
+          "title": "Silent Night",
           "slot": "",
           "soloist": ""
         }
