@@ -21,5 +21,12 @@
       }
     ]
   },
-  "services": []
+  "services": [
+    {
+      "id": "2026-12-27-sunday_am",
+      "date": "2026-12-27",
+      "type": "sunday_am",
+      "songs": []
+    }
+  ]
 }
