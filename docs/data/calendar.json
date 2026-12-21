@@ -23,19 +23,6 @@
   },
   "services": [
     {
-      "id": "2026-11-15-sunday_pm",
-      "date": "2026-11-15",
-      "type": "sunday_pm",
-      "songs": [
-        {
-          "songId": "his-life-for-mine",
-          "title": "His Life for Mine",
-          "slot": "4",
-          "soloist": "Beth Dendler"
-        }
-      ]
-    },
-    {
       "id": "2026-11-22-sunday_am",
       "date": "2026-11-22",
       "type": "sunday_am",
